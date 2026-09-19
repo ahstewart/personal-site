@@ -1,0 +1,58 @@
+---
+layout: single
+---
+
+{% if page.tech or page.repo or page.site or page.status %}
+<div class="project-facts">
+  {% if page.status %}
+  <div class="project-facts__row">
+    <span class="project-facts__k">Status</span>
+    <span class="project-facts__v project-status project-status--{{ page.status }}">{{ page.status }}</span>
+  </div>
+  {% endif %}
+
+  {% if page.tech %}
+  <div class="project-facts__row">
+    <span class="project-facts__k">Built with</span>
+    <span class="project-facts__v">{{ page.tech | join: " · " }}</span>
+  </div>
+  {% endif %}
+
+  {% if page.repo or page.site %}
+  <div class="project-facts__row">
+    <span class="project-facts__k">Links</span>
+    <span class="project-facts__v">
+      {% if page.site %}<a href="{{ page.site }}" target="_blank" rel="noopener">{{ page.site | remove: "https://" | remove: "http://" }}</a>{% endif %}
+      {% if page.site and page.repo %} · {% endif %}
+      {% if page.repo %}<a href="{{ page.repo }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
+    </span>
+  </div>
+  {% endif %}
+</div>
+
+<style>
+.project-facts {
+  margin: 0 0 2em;
+  padding: 0.9em 1.1em;
+  border-left: 3px solid #ddd;
+  background: #fafafa;
+  font-size: 0.8em;
+}
+.project-facts__row { display: flex; gap: 0.9em; padding: 0.15em 0; flex-wrap: wrap; }
+.project-facts__k {
+  flex: 0 0 5.5em; color: #999; text-transform: uppercase;
+  letter-spacing: 0.05em; font-size: 0.85em; padding-top: 0.15em;
+}
+.project-facts__v { flex: 1 1 auto; color: #555; }
+.project-status {
+  text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.85em;
+  padding: 0.1em 0.5em; border-radius: 2px; background: #eee; color: #666;
+}
+.project-status--active   { background: #2f6f4f; color: #fff; }
+.project-status--shipped  { background: #3a5f8a; color: #fff; }
+.project-status--paused   { background: #8a6d1f; color: #fff; }
+.project-status--archived { background: #eee; color: #999; }
+</style>
+{% endif %}
+
+{{ content }}

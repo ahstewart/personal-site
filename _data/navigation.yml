@@ -1,9 +1,9 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
+  - title: "Projects"
+    url: /projects/
+  - title: "Ideas"
+    url: /ideas/
   - title: "About"
     url: /about/
+  - title: "CV"
+    url: /cv/

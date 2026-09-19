@@ -1,7 +1,35 @@
 ---
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: true
+layout: splash
+permalink: /
+title: false
+header:
+  overlay_color: "#333"
+  overlay_filter: "0.5"
+  caption: false
+excerpt: "I like building things and solving problems. Here's what I'm working on, and the much longer list of what I'd like to work on."
 ---
+
+<div style="max-width: 900px; margin: 0 auto;">
+
+<h2 id="projects">Projects</h2>
+
+<div class="grid__wrapper">
+  {% assign recent = site.projects | where_exp: "p", "p.status != 'archived'" | sort: "date" | reverse %}
+  {% for post in recent limit: 6 %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>
+
+<p><a href="{{ '/projects/' | relative_url }}">All projects &rarr;</a></p>
+
+<h2 id="ideas">The idea pile</h2>
+
+<p>
+  Every mostly-insane idea that might one day become a project lives on the
+  <a href="{{ '/ideas/' | relative_url }}">ideas page</a> &mdash;
+  {{ site.data.ideas | size }} of them so far, searchable and filterable by tag,
+  and sortable by how hard they'd be. When one grows legs, it graduates into a
+  project.
+</p>
+
+</div>

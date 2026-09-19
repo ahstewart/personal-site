@@ -1,17 +1,24 @@
 source "https://rubygems.org"
 
-gem "github-pages", group: :jekyll_plugins
+# Jekyll 4 + the Minimal Mistakes gem theme.
+#
+# NOT using the `github-pages` gem: it pins Jekyll 3.9 and a stack of old
+# native gems (wdm, ffi) that will not build on modern Ruby. That means
+# GitHub's own "deploy from branch" Pages build can't build this site --
+# deploy with the Actions workflow in .github/workflows/ instead.
+gem "jekyll", "~> 4.4"
+gem "minimal-mistakes-jekyll", "~> 4.27"
 
-gem "tzinfo-data"
-gem "wdm", "~> 0.1.0" if Gem.win_platform?
-
-# If you have any plugins, put them here!
 group :jekyll_plugins do
-  gem "jekyll-paginate"
   gem "jekyll-sitemap"
   gem "jekyll-gist"
   gem "jekyll-feed"
   gem "jemoji"
   gem "jekyll-include-cache"
-  gem "jekyll-algolia"
 end
+
+# webrick left Ruby's stdlib in 3.0; `jekyll serve` needs it.
+gem "webrick", "~> 1.8"
+
+# Timezone data, which Windows does not ship.
+gem "tzinfo-data", platforms: [:windows]

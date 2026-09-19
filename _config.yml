@@ -1,94 +1,78 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-
+# ----------------------------------------------------------------------------
 # Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-title: MM
-email:
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-twitter_username: username
-github_username: username
+# ----------------------------------------------------------------------------
+title: "Andrew Stewart"
+email: ah.stewart@outlook.com
+description: >-
+  Personal site. Things I'm building, and the much longer list of things I'd
+  like to build.
+github_username: ahstewart
 minimal_mistakes_skin: default
 search: true
+# url: "https://ahstewart.github.io"   # uncomment and set once deployed
+# baseurl: ""                          # set to "/repo-name" if not a user site
 
+# ----------------------------------------------------------------------------
 # Build settings
+# ----------------------------------------------------------------------------
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
-# Outputting
-permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+theme: minimal-mistakes-jekyll
+permalink: /blog/:title/
+timezone: America/Los_Angeles
 
 include:
   - _pages
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
-
-# Plugins (previously gems:)
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
 
+# ----------------------------------------------------------------------------
+# Collections
+# ----------------------------------------------------------------------------
+# Projects are real, in-flight work: one file each, each with its own page.
+# Ideas are NOT a collection -- they live in _data/ideas.yml so that jotting
+# one down is a four-line append instead of a new file. See _pages/ideas.md.
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# ----------------------------------------------------------------------------
+# Author sidebar
+# ----------------------------------------------------------------------------
 author:
-  name   : "First Lastname"
-  avatar : "/assets/images/bio-photo.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  name     : "Andrew Stewart"
+  avatar   : "/assets/images/bio-photo.jpg"
+  bio      : "Product manager. Formerly a physics student pointing telescopes at things."
+  location : "Redlands, CA"
   links:
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://github.com/ahstewart"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:ah.stewart@outlook.com"
+    - label: "Signal Snapshot"
+      icon: "fas fa-fw fa-chart-bar"
+      url: "https://signalsnapshot.com"
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://github.com/ahstewart"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:ah.stewart@outlook.com"
 
+# ----------------------------------------------------------------------------
+# Defaults
+# ----------------------------------------------------------------------------
 defaults:
-  # _posts
   - scope:
       path: ""
       type: posts
@@ -96,16 +80,24 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
-      comments: true
+      comments: false
       share: true
       related: true
-  # _pages
   - scope:
       path: "_pages"
       type: pages
     values:
       layout: single
       author_profile: true
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+      author_profile: true
+      share: true
+      toc: true
+      toc_sticky: true
 
 category_archive:
   type: liquid

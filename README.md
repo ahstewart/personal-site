@@ -1,27 +1,106 @@
-# Minimal Mistakes remote theme starter
+# Personal site
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+[Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) (Jekyll),
+set up for three things: projects, ideas, and a CV.
 
-Contains basic configuration to get you a site with:
+## Where things live
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+| What | Where | How to add one |
+|---|---|---|
+| A project | `_projects/*.md` | Copy `_projects/_TEMPLATE.md` to `_projects/my-thing.md` |
+| An idea | `_data/ideas.yml` | Append 2–4 lines at the top |
+| CV content | `_data/cv.yml` | Edit in place |
+| CV PDF | `assets/cv.pdf` | Drop the file in; the button appears automatically |
+| About text | `_pages/about.md` | Edit in place |
+| A blog post | `_posts/YYYY-MM-DD-slug.md` | Optional; delete `_posts/` if you never blog |
+| Nav bar | `_data/navigation.yml` | |
+| Site title, author, links | `_config.yml` | |
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
+## Adding an idea
 
+Only `title` is required:
+
+```yaml
+- title: "Bird feeder that identifies what lands on it"
+  note: "Camera + species classifier."
+  tags: [hardware, ml]
+  status: brewing        # raw | brewing | next | promoted | dead
+  added: 2026-09-19
+```
+
+New tags become filter chips on `/ideas/` automatically — no other file to
+touch. When an idea becomes real, set `status: promoted`, add
+`project: /projects/the-thing/`, and write the project file.
+
+Ideas marked `dead` are hidden from the default view but stay in the file and
+show up under the "Dead" filter. Nothing is ever deleted.
+
+## Adding a project
+
+```yaml
 ---
+title: "Desk Tide Clock"
+excerpt: "One sentence for the project card."
+date: 2026-08-02
+status: active         # active | shipped | paused | archived
+tags: [hardware, e-ink]
+tech: [Python, Raspberry Pi]
+repo: https://github.com/you/tide-clock
+header:
+  teaser: /assets/images/projects/tide-clock.png
+---
+```
 
-## Troubleshooting
+`status` controls which section of `/projects/` it lands in. `active` projects
+also appear on the homepage.
 
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
+## Running it locally
 
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+Requires Ruby. Not currently installed on this machine — install
+[RubyInstaller with the DevKit](https://rubyinstaller.org/) first, then:
+
+```sh
+bundle install
+bundle exec jekyll serve --livereload
+```
+
+Site at <http://localhost:4000>.
+
+## Deploying
+
+Push to GitHub and enable Pages (Settings → Pages → Deploy from branch →
+`master` / root). Then uncomment and set `url:` in `_config.yml` — some theme
+features generate absolute URLs and need it.
+
+For a user site (`you.github.io`), leave `baseurl` empty. For a project repo,
+set `baseurl: "/repo-name"`.
+
+## Ported from the old Pelican site
+
+Content came from `C:/Users/ahste/Projects/website/ahstewart.github.io`:
+
+- 4 project writeups (`content/projects/`) -> `_projects/`
+- The ideas table (`content/pages/ideas.md`) -> `_data/ideas.yml`, keeping the
+  Complexity / Human Value / Originality columns
+- Bio (`content/pages/about.md`) -> `_pages/about.md`
+- `content/att/resume_2-13-25.pdf` -> `assets/cv.pdf`, and its text parsed into
+  `_data/cv.yml`
+
+The old site's `plan.txt` to-do list, still outstanding:
+
+- [ ] Figure out what kind of voice to use
+- [ ] Finish the OASIS writeup (Results / Takeaways / Looking Forward are empty)
+- [ ] Finish the Signal Snapshot writeup
+- [ ] Finish the 4ear writeup
+- [ ] Write the Sleeper writeup (`_projects/sleeper.md` is a stub)
+- [ ] Jot down all ideas (only 5 carried over)
+- [ ] Choose a theme skin (`minimal_mistakes_skin` in `_config.yml`)
+
+## Still to check
+
+- [ ] `assets/images/bio-photo.jpg` is still the theme's placeholder
+- [ ] Project `status` values were inferred, not stated -- verify each one
+- [ ] `_config.yml` -- set `url:` before deploying
+- [ ] Phone number from the resume was deliberately left out of `_data/cv.yml`
+- [ ] The bio says "ed tech company" and mentions homeschool teaching, which
+      isn't on the resume -- reconcile the two if you want them consistent

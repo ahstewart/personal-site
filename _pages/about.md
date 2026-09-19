@@ -1,8 +1,28 @@
 ---
 permalink: /about/
 title: "About"
+toc: false
 ---
 
-Tempor velit sint sunt ipsum tempor enim ad qui ullamco. Est dolore anim ad velit duis dolore minim sunt aliquip amet commodo labore. Ut eu pariatur aute ea aute excepteur laborum. Esse ea esse excepteur minim mollit qui cillum excepteur ex dolore magna. Labore deserunt fugiat incididunt incididunt sint ea. Consequat dolore aute laboris quis proident quis non et est consectetur ex eiusmod sit culpa.
+I like building things and solving problems. I'm currently a product manager at
+an ed tech company. Before that, I worked as a Math and Science teacher for
+homeschoolers, and before that I worked as a research assistant at UCSB's
+Experimental Cosmology Lab.
 
-Cupidatat ea do et in excepteur in. Ad nostrud ut est esse eu duis ea sunt eiusmod. Aliquip tempor veniam sint elit fugiat. Velit incididunt laboris amet incididunt labore dolore irure velit excepteur commodo deserunt laborum. Consectetur eu fugiat veniam veniam Lorem labore magna eiusmod. Ea occaecat reprehenderit pariatur consectetur minim labore ut aliquip.
+---
+
+Two things live on this site:
+
+- **[Projects]({{ '/projects/' | relative_url }})** — the things that made it
+  past the "I should really build that" stage.
+- **[Ideas]({{ '/ideas/' | relative_url }})** — everything that hasn't, yet.
+  Mostly insane, written down as they come to me. It's supposed to be a long
+  list.
+
+There's also a [CV]({{ '/cv/' | relative_url }}), though I've never felt that a
+resume is the optimal vehicle for getting to know a person and their interests.
+
+## Elsewhere
+
+- GitHub: [@ahstewart](https://github.com/ahstewart)
+- Email: [ah.stewart@outlook.com](mailto:ah.stewart@outlook.com)

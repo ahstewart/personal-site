@@ -1,0 +1,106 @@
+# ---------------------------------------------------------------------------
+# CV content. Rendered by _pages/cv.md.
+#
+# Ported from resume_2-13-25.pdf (the old Pelican site's attachment), which is
+# also served verbatim at assets/cv.pdf via the download button.
+#
+# Deliberately omitted: phone number and street-level contact info. Add them
+# back if you actually want them on a public, crawlable page.
+# ---------------------------------------------------------------------------
+
+pdf: /assets/cv.pdf
+updated: "February 2025"
+location: "Redlands, CA"
+email: ah.stewart@outlook.com
+github: https://github.com/ahstewart
+
+summary: >
+  Product manager working on data analytics and reporting products, with a
+  background in physics and astronomy research. I like building things and
+  solving problems — professionally on product strategy and roadmaps, and in
+  my own time on machine learning, astronomy software, and analytics.
+
+experience:
+  - role: "Product Manager — Analytics & Reporting"
+    org: "Cayuse LLC"
+    location: "Redlands, CA (Remote)"
+    start: "February 2024"
+    end: "Present"
+    bullets:
+      - "Responsible for developing and bringing to market a new suite of data analytics and reporting products."
+      - "Launched first product (an analytics dashboard) in early 2024. The product has seen 15% growth quarter over quarter since launch and will boast a positive contribution margin in its first year."
+
+  - role: "Product Manager — Proposals S2S"
+    org: "Cayuse LLC"
+    location: "Redlands, CA (Remote)"
+    start: "October 2022"
+    end: "Present"
+    bullets:
+      - "Owns the development and maintenance of the Proposals S2S product strategy, roadmap, and backlog."
+      - "Leads all team agile ceremonies and owns the product's release pipeline."
+      - "Product has consistently boasted the highest NPS and ARR at the company."
+      - "Product software quality has increased quarter over quarter by an average of 9% (an internal metric combining support ticket rate, bug density, server downtime, and more)."
+      - "Redefined and evangelized product vision and strategy, garnering alignment throughout the organization."
+      - "Spearheaded effort to improve integrations with multiple Cayuse products and external services."
+
+  - role: "Product Owner"
+    org: "Cayuse LLC"
+    location: "Redlands, CA (Remote)"
+    start: "November 2021"
+    end: "October 2022"
+    bullets:
+      - "As PO for Cayuse's flagship SaaS product, Sponsored Projects, coordinated with the Product Manager and other internal stakeholders to define product epics, create user stories, and plan releases."
+      - "Conducted weekly planning sessions to maintain and refine the team backlog."
+      - "Leveraged historical team data and various agile metrics to make intelligent decisions on backlog prioritization and PI/sprint planning."
+      - "Oversaw the release of several major features over a 6 month period that solidified the product's standing in APAC markets."
+
+  - role: "Business Analyst"
+    org: "iMedRIS Data Corporation"
+    location: "Redlands, CA"
+    start: "May 2020"
+    end: "November 2021"
+    bullets:
+      - "Collaborated with Customer Success, Project Management, and Engineering teams to create feature requirement documentation and oversee feature development."
+      - "Acted as the company's Content Manager: oversaw the customer-facing Confluence site, wrote and published technical manuals for more than 12 products, and developed release and patch notes."
+
+  - role: "Founder"
+    org: "4ear"
+    location: "Redlands, CA"
+    start: "August 2018"
+    end: "May 2020"
+    bullets:
+      - "Startup focused on leveraging machine learning techniques on audio data to make insightful inferences. Primary focus was performing better fault detection on internal combustion engines."
+
+research:
+  - role: "Lead Researcher, Optical SETI"
+    org: "Experimental Cosmology Lab — University of California, Santa Barbara"
+    start: "July 2017"
+    end: "September 2019"
+    bullets:
+      - "Lead researcher for the Experimental Cosmology Lab's Optical SETI team. Researched continuous-wave Optical SETI detection systems, specifically the software needed to make a cheap and robust system a reality."
+      - "Developed and maintained OasisPy, a Python package designed to search astronomical images for transient sources of light that may be indicative of an incident optical signal from an extraterrestrial civilization."
+
+  - role: "Student Researcher"
+    org: "Emory University Observatory — Emory Department of Physics"
+    start: "September 2016"
+    end: "May 2018"
+    bullets:
+      - "Working with PI Horace Dale, logged over 100 hours of observation time in Emory's in-house observatory. Duties included telescope programming and operation, data collection, and data processing."
+
+education:
+  - degree: "B.S. in Physics & Astronomy"
+    org: "Emory University"
+    location: "Atlanta, GA"
+    start: ""
+    end: "May 2018"
+    note: "GPA 3.51"
+
+skills:
+  - group: "Technical"
+    items: [Python, TensorFlow, Git, "PHP / HTML / CSS / Javascript", "SQL / PostgreSQL", "Snowflake / Sigma", Swagger, Postman]
+  - group: "Agile"
+    items: ["SAFe methodologies", "Jira / Confluence", "Aha!", Figma]
+
+certifications:
+  - title: "Certified SAFe PM/PO"
+    year: "April 2022"

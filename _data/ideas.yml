@@ -1,0 +1,54 @@
+# ---------------------------------------------------------------------------
+# The idea pile. "Here's where I write down my mostly insane ideas, as they
+# come to me."
+#
+# Adding one is meant to take ten seconds. Only `title` is required.
+#
+#   title:       the idea, in as many words as it takes
+#   note:        optional elaboration, a sentence or two
+#   complexity:  Low | Low-Medium | Medium | Medium-High | High | Very High
+#   value:       same scale -- how much good would this do anyone?
+#   originality: same scale -- has someone already built this?
+#   tags:        optional list; they become filter chips automatically
+#   status:      raw | brewing | next | promoted | dead   (default: raw)
+#   added:       optional YYYY-MM-DD
+#   project:     path to the project page, once it graduates
+#   repo:        optional GitHub URL
+#   site:        optional live URL
+#
+# Nothing is ever deleted. Ideas marked `dead` just hide from the default view.
+# ---------------------------------------------------------------------------
+
+- title: "Detecting car engine faults using sound"
+  note: "Computer audition + deep neural nets to classify that noise your car is making, without a $200 diagnostic fee."
+  complexity: Very High
+  tags: [machine-learning, audio]
+  status: promoted
+  project: /projects/4ear/
+
+- title: "Fake Astronomy Picture of the Day"
+  note: "Feed a real APOD description to an image generation model and see how the fake compares to the real thing."
+  complexity: Medium
+  tags: [astronomy, machine-learning, image-processing]
+  status: promoted
+  project: /projects/fapod/
+
+- title: "Automating Optical SETI"
+  note: "Difference imaging over dense sky survey data, looking for continuous-wave laser signals."
+  complexity: High
+  tags: [astronomy, optical-seti, image-processing]
+  status: promoted
+  project: /projects/oasis/
+
+- title: "Signal Snapshot"
+  note: "Spotify Wrapped, but for your Signal conversations. Entirely client-side so the data never leaves your browser."
+  complexity: Low-Medium
+  tags: [analytics, privacy, react]
+  status: promoted
+  project: /projects/signal-snapshot/
+  site: https://signalsnapshot.com
+
+- title: "Air hockey simulation"
+  complexity: High
+  tags: [simulation]
+  status: raw
