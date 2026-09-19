@@ -2,21 +2,25 @@
 # The idea pile. "Here's where I write down my mostly insane ideas, as they
 # come to me."
 #
-# Adding one is meant to take ten seconds. Only `title` is required.
+# Rendered as a sortable, searchable, paginated table at /ideas/ -- one row
+# per idea. Adding one should take ten seconds:
 #
-#   title:       the idea, in as many words as it takes
-#   note:        optional elaboration, a sentence or two
+#   - title: "The idea, in a few words"
+#     note: "One sentence on what it is."
+#
+# That's the whole minimum. `title` is the only required field.
+#
+# Everything else is optional garnish:
 #   complexity:  Low | Low-Medium | Medium | Medium-High | High | Very High
-#   value:       same scale -- how much good would this do anyone?
-#   originality: same scale -- has someone already built this?
-#   tags:        optional list; they become filter chips automatically
+#                (sortable column -- click the header)
+#   tags:        free-form list; each becomes a filter chip automatically
 #   status:      raw | brewing | next | promoted | dead   (default: raw)
-#   added:       optional YYYY-MM-DD
 #   project:     path to the project page, once it graduates
-#   repo:        optional GitHub URL
-#   site:        optional live URL
+#   repo / site: optional URLs, shown as small icons next to the title
+#   added:       optional YYYY-MM-DD
 #
-# Nothing is ever deleted. Ideas marked `dead` just hide from the default view.
+# Nothing is ever deleted. Ideas marked `dead` just hide from the default
+# view; the "Dead" filter brings them back.
 # ---------------------------------------------------------------------------
 
 - title: "Detecting car engine faults using sound"

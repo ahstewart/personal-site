@@ -18,22 +18,22 @@ set up for three things: projects, ideas, and a CV.
 
 ## Adding an idea
 
-Only `title` is required:
+Ideas render as a sortable, searchable, paginated table at `/ideas/` -- one row
+each. The minimum is two lines:
 
 ```yaml
 - title: "Bird feeder that identifies what lands on it"
   note: "Camera + species classifier."
-  tags: [hardware, ml]
-  status: brewing        # raw | brewing | next | promoted | dead
-  added: 2026-09-19
 ```
 
-New tags become filter chips on `/ideas/` automatically — no other file to
-touch. When an idea becomes real, set `status: promoted`, add
-`project: /projects/the-thing/`, and write the project file.
+Optional extras: `complexity` (a sortable column, using the Low -> Very High
+scale), `tags` (each becomes a filter chip automatically), `status`
+(`raw` | `brewing` | `next` | `promoted` | `dead`), `repo`, `site`, `added`.
 
-Ideas marked `dead` are hidden from the default view but stay in the file and
-show up under the "Dead" filter. Nothing is ever deleted.
+When an idea becomes real, set `status: promoted`, add
+`project: /projects/the-thing/`, and write the project file. Ideas marked
+`dead` are hidden from the default view but stay in the file under the "Dead"
+filter. Nothing is ever deleted.
 
 ## Adding a project
 
