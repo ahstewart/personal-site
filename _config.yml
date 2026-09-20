@@ -4,8 +4,7 @@
 title: "Andrew Stewart"
 email: ah.stewart@outlook.com
 description: >-
-  Personal site. Things I'm building, and the much longer list of things I'd
-  like to build.
+  Personal site.
 github_username: ahstewart
 minimal_mistakes_skin: default
 search: true
@@ -47,8 +46,7 @@ collections:
 author:
   name     : "Andrew Stewart"
   avatar   : "/assets/images/bio-photo.jpg"
-  bio      : "Product manager. Formerly a physics student pointing telescopes at things."
-  location : "Redlands, CA"
+  bio      : "I like to build things. Product Manager at an Ed Tech company."
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"

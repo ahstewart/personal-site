@@ -11,10 +11,7 @@ classes: wide
 {% assign live = site.data.ideas | where_exp: "i", "i.status != 'dead'" %}
 
 <p class="ideas-intro">
-  Here's where I write down my mostly insane ideas, as they come to me. Most of
-  these will never happen, which is fine &mdash; the point is that none of them
-  are lost. When one gets serious it moves over to
-  <a href="{{ '/projects/' | relative_url }}">projects</a>.
+  Ideas I have from time to time.
 </p>
 
 <div class="ideas-toolbar">

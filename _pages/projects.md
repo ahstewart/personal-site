@@ -6,8 +6,7 @@ author_profile: true
 classes: wide
 ---
 
-Things I'm actually working on. Anything still at the "wouldn't it be cool if"
-stage lives on the [ideas page]({{ '/ideas/' | relative_url }}) instead.
+Things I'm building.
 
 {% assign statuses = "active|shipped|paused|archived" | split: "|" %}
 {% assign labels = "In progress|Shipped|On the back burner|Archived" | split: "|" %}
