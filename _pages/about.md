@@ -2,6 +2,7 @@
 permalink: /about/
 title: "About"
 toc: false
+published: false
 ---
 
 I like building things and solving problems. I'm currently a product manager at

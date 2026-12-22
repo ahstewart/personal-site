@@ -5,6 +5,7 @@ layout: single
 author_profile: true
 toc: true
 toc_sticky: true
+published: false
 ---
 
 {% assign cv = site.data.cv %}
